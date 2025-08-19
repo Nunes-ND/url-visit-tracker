@@ -44,7 +44,6 @@ export default defineConfig(({ mode }) => ({
 				test: {
 					name: { label: 'integration', color: 'yellow' },
 					include: ['src/**/*-integration.test.ts'],
-					singleThread: true,
 				},
 			},
 		],
